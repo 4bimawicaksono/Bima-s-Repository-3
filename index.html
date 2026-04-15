@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Metrics Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <h1>Social Media Metrics Calculator</h1>
+      <p class="subtitle">Enter your campaign data to instantly calculate core performance metrics.</p>
+
+      <form id="metrics-form" class="grid">
+        <label>
+          Ad Spend ($)
+          <input id="spend" type="number" min="0" step="0.01" value="1000">
+        </label>
+
+        <label>
+          Impressions
+          <input id="impressions" type="number" min="0" step="1" value="50000">
+        </label>
+
+        <label>
+          Clicks
+          <input id="clicks" type="number" min="0" step="1" value="1200">
+        </label>
+
+        <label>
+          Conversions
+          <input id="conversions" type="number" min="0" step="1" value="75">
+        </label>
+
+        <label>
+          Revenue ($)
+          <input id="revenue" type="number" min="0" step="0.01" value="3200">
+        </label>
+      </form>
+
+      <div class="actions">
+        <button id="calculate-btn" type="button">Calculate Metrics</button>
+        <button id="reset-btn" type="button" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Results</h2>
+      <div class="results" id="results"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
